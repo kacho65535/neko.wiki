@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chrome でしか動作しません。(Microsoft　edgeでも動くけど)
+
+### 診断結果
+[こちら](Results)
